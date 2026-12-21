@@ -1,18 +1,15 @@
 ## Hi, I'm Lakshmi Praharsha Maram  👋
-**Machine Learning**
+## 👩‍💻 About Me
 
+Hi! I'm **Maram Lakshmi Praharsha**, an Electronics and Communication Engineering (ECE) student passionate about technology, innovation, and problem-solving.
 
-<!--
-**praharsha-maram/praharsha-maram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Currently pursuing B.Tech in Electronics and Communication Engineering.
+- 💻 Interested in Python, Web Development, Artificial Intelligence, and IoT.
+- 🚀 Worked on projects like Smart Parking System and Early Motor Failure Detection System.
+- 📄 Published a research paper in IJERT.
+- 🏆 Participated in hackathons, paper presentations, and project exhibitions.
+- 📜 Earned certifications from NPTEL and HackerRank.
+- 🌱 Currently learning new technologies and improving my technical skills.
+- 🎯 Aspiring to build innovative solutions and grow as a technology professional.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**"Learning, Building, and Growing Every Day!"** ✨
